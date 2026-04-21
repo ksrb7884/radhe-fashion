@@ -1,0 +1,251 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Radhe Fashion - Handcrafted Cotton Suit</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#8b4c52",
+                        "surface-variant": "#e5e2dd",
+                        "inverse-surface": "#31302d",
+                        "on-tertiary-fixed-variant": "#514531",
+                        "on-tertiary-fixed": "#231a09",
+                        "outline-variant": "#d7c1c2",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f3f0eb",
+                        "on-primary-fixed": "#380b12",
+                        "on-background": "#1c1c19",
+                        "outline": "#857373",
+                        "primary-fixed-dim": "#ffb2b8",
+                        "on-secondary-fixed-variant": "#304a5a",
+                        "background": "#fcf9f4",
+                        "primary-fixed": "#ffdadb",
+                        "tertiary-container": "#b1a087",
+                        "tertiary-fixed": "#f3e0c5",
+                        "tertiary-fixed-dim": "#d6c4aa",
+                        "secondary-container": "#c8e3f7",
+                        "surface": "#fcf9f4",
+                        "surface-container-high": "#ebe8e3",
+                        "secondary-fixed-dim": "#afcadd",
+                        "surface-dim": "#dcdad5",
+                        "primary-container": "#d98e94",
+                        "surface-container-low": "#f6f3ee",
+                        "on-primary-container": "#5e282e",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#486272",
+                        "on-tertiary-container": "#423724",
+                        "on-secondary-container": "#4c6677",
+                        "on-surface": "#1c1c19",
+                        "on-surface-variant": "#524344",
+                        "secondary-fixed": "#cbe6fa",
+                        "inverse-primary": "#ffb2b8",
+                        "primary": "#8b4c52",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#6a5c47",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#6f353b",
+                        "surface-container": "#f0ede9",
+                        "surface-bright": "#fcf9f4",
+                        "on-secondary-fixed": "#001e2d",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e5e2dd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Plus Jakarta Sans", "sans-serif"],
+                        "label": ["Plus Jakarta Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-zinc-900/70 backdrop-blur-md shadow-sm dark:shadow-none tonal-shift bg-zinc-50 dark:bg-zinc-800/50">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-8">
+<a class="font-serif text-2xl font-semibold tracking-tighter text-rose-900 dark:text-rose-100" href="#">Radhe Fashion</a>
+<div class="hidden md:flex gap-6 font-serif text-lg tracking-tight">
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-rose-800 transition-colors" href="shop-all.html">Collections</a>
+<a class="text-rose-800 dark:text-rose-300 border-b-2 border-rose-800/20 pb-1" href="shop-all.html">Shop All</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-rose-800 transition-colors" href="our-story.html">Our Story</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-rose-800 transition-colors" href="contact-us.html">Contact</a>
+</div>
+</div>
+<div class="flex items-center gap-4 text-rose-800 dark:text-rose-300">
+<button class="scale-102 hover:opacity-90 active:scale-95 transition-transform hover:bg-rose-50/50 dark:hover:bg-rose-900/20 transition-all duration-300 p-2 rounded-full">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<a href="checkout.html"><button class="scale-102 hover:opacity-90 active:scale-95 transition-transform hover:bg-rose-50/50 dark:hover:bg-rose-900/20 transition-all duration-300 p-2 rounded-full relative">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-rose-800 rounded-full"></span>
+</button></a>
+<button class="scale-102 hover:opacity-90 active:scale-95 transition-transform hover:bg-rose-50/50 dark:hover:bg-rose-900/20 transition-all duration-300 p-2 rounded-full hidden md:block">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-28 pb-20 px-4 md:px-8 max-w-screen-2xl mx-auto w-full">
+<!-- Breadcrumbs -->
+<nav aria-label="Breadcrumb" class="flex text-sm text-on-surface-variant mb-8">
+<ol class="inline-flex items-center space-x-1 md:space-x-3">
+<li class="inline-flex items-center">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+</li>
+<li>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-sm mx-1">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Ethnic Wear</a>
+</div>
+</li>
+<li aria-current="page">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-sm mx-1">chevron_right</span>
+<span class="text-on-surface font-medium">Exquisite Purple Embroidered Suit</span>
+</div>
+</li>
+</ol>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+<!-- Image Gallery (Asymmetric Bento-ish) -->
+<div class="lg:col-span-7 flex flex-col gap-4">
+<div class="relative w-full aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low group cursor-crosshair">
+<img alt="Main product image" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Exquisite purple embroidered suit with gold detailing on a mannequin" src="https://lh3.googleusercontent.com/aida/ADBb0ugyksSLXDiatGIGJ5SXquHqCRoigiVczOormU0R00T-RxkwTkOz5J-SP7W6J6kONIzwoSJuKIktVHjOwlOCGg7tZuCKwz1xEafwD3qeF1Sjpvf-lRkjHDMN3OEiZ93ZnKrOUzXVng2t7GCveBDT-exQLCuHk85b4myDUwvhUT_Y9lnYQNh-615QormNgxT9qwtK8psj9NoLaderUb1ZT0j-QuE8tI7lGWVZf6S5jF-alt9ij3f4Hvaa7n46xDYo-juy5tl2fHyFG_s">
+</div>
+<div class="grid grid-cols-3 gap-4">
+<button class="aspect-square rounded-lg overflow-hidden bg-surface-container-low ghost-border-heavy">
+<img alt="Detail view 1" class="w-full h-full object-cover" data-alt="Close-up detail of the delicate embroidery on the neckline of the dusty rose cotton suit" src="https://lh3.googleusercontent.com/aida/ADBb0ugyksSLXDiatGIGJ5SXquHqCRoigiVczOormU0R00T-RxkwTkOz5J-SP7W6J6kONIzwoSJuKIktVHjOwlOCGg7tZuCKwz1xEafwD3qeF1Sjpvf-lRkjHDMN3OEiZ93ZnKrOUzXVng2t7GCveBDT-exQLCuHk85b4myDUwvhUT_Y9lnYQNh-615QormNgxT9qwtK8psj9NoLaderUb1ZT0j-QuE8tI7lGWVZf6S5jF-alt9ij3f4Hvaa7n46xDYo-juy5tl2fHyFG_s">
+</button>
+<button class="aspect-square rounded-lg overflow-hidden bg-surface-container-low opacity-70 hover:opacity-100 transition-opacity">
+<img alt="Detail view 2" class="w-full h-full object-cover" data-alt="Fabric texture close-up of the premium handcrafted cotton material in dusty rose" src="https://lh3.googleusercontent.com/aida/ADBb0ugyksSLXDiatGIGJ5SXquHqCRoigiVczOormU0R00T-RxkwTkOz5J-SP7W6J6kONIzwoSJuKIktVHjOwlOCGg7tZuCKwz1xEafwD3qeF1Sjpvf-lRkjHDMN3OEiZ93ZnKrOUzXVng2t7GCveBDT-exQLCuHk85b4myDUwvhUT_Y9lnYQNh-615QormNgxT9qwtK8psj9NoLaderUb1ZT0j-QuE8tI7lGWVZf6S5jF-alt9ij3f4Hvaa7n46xDYo-juy5tl2fHyFG_s">
+</button>
+<button class="aspect-square rounded-lg overflow-hidden bg-surface-container-low opacity-70 hover:opacity-100 transition-opacity">
+<img alt="Detail view 3" class="w-full h-full object-cover" data-alt="Model wearing the dusty rose cotton suit walking gracefully, showing the drape and flow of the fabric" src="https://lh3.googleusercontent.com/aida/ADBb0ugyksSLXDiatGIGJ5SXquHqCRoigiVczOormU0R00T-RxkwTkOz5J-SP7W6J6kONIzwoSJuKIktVHjOwlOCGg7tZuCKwz1xEafwD3qeF1Sjpvf-lRkjHDMN3OEiZ93ZnKrOUzXVng2t7GCveBDT-exQLCuHk85b4myDUwvhUT_Y9lnYQNh-615QormNgxT9qwtK8psj9NoLaderUb1ZT0j-QuE8tI7lGWVZf6S5jF-alt9ij3f4Hvaa7n46xDYo-juy5tl2fHyFG_s">
+</button>
+</div>
+</div>
+<!-- Product Info & Actions -->
+<div class="lg:col-span-5 flex flex-col pt-4 lg:pt-10">
+<div class="mb-6">
+<span class="text-xs font-semibold tracking-wider text-secondary uppercase mb-2 block">Heritage Collection</span>
+<h1 class="font-headline text-4xl lg:text-5xl font-normal text-on-surface mb-4 leading-tight tracking-[-0.02em]">Exquisite Purple Embroidered Suit</h1>
+<p class="text-2xl text-on-surface-variant font-light">₹4,599</p>
+</div>
+<div class="bg-surface-container-low rounded-xl p-6 mb-8">
+<h3 class="font-headline text-lg mb-3 text-on-surface">Description</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        Embrace the elegance of traditional craftsmanship with our Handcrafted Cotton Suit. Woven from the finest long-staple cotton, this piece offers an incredibly soft drape while maintaining a structured silhouette. The delicate thread work is inspired by historical motifs, brought to life by master artisans.
+                    </p>
+<ul class="text-sm text-on-surface-variant space-y-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">check_circle</span> 100% Pure Premium Cotton</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">check_circle</span> Hand-embroidered detailing</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-secondary">check_circle</span> Includes Kurta, Pant, and Dupatta</li>
+</ul>
+</div>
+<!-- Size Selection -->
+<div class="mb-8">
+<div class="flex justify-between items-center mb-3">
+<h3 class="text-sm font-semibold text-on-surface uppercase tracking-wide">Select Size</h3>
+<button class="text-xs text-primary hover:underline">Size Guide</button>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="w-12 h-12 rounded-full bg-surface-container-highest text-on-surface text-sm font-medium hover:bg-surface-dim transition-colors">S</button>
+<button class="w-12 h-12 rounded-full primary-gradient text-on-primary text-sm font-medium shadow-md shadow-primary/20">M</button>
+<button class="w-12 h-12 rounded-full bg-surface-container-highest text-on-surface text-sm font-medium hover:bg-surface-dim transition-colors">L</button>
+<button class="w-12 h-12 rounded-full bg-surface-container-highest text-on-surface text-sm font-medium hover:bg-surface-dim transition-colors">XL</button>
+<button class="w-12 h-12 rounded-full bg-surface-container-highest text-on-surface text-sm font-medium hover:bg-surface-dim transition-colors">XXL</button>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-4 mb-6">
+<button class="w-full py-4 rounded-lg primary-gradient text-on-primary font-medium text-lg hover:scale-[1.02] transition-transform shadow-lg shadow-primary/10">Buy Now</button>
+<button class="w-full py-4 rounded-lg ghost-border bg-surface text-primary font-medium text-lg hover:bg-surface-container-low transition-colors">Add to Cart</button>
+</div>
+<!-- Policy Note -->
+<div class="flex items-start gap-3 p-4 bg-error-container/30 rounded-lg">
+<span class="material-symbols-outlined text-error mt-0.5">info</span>
+<div>
+<p class="text-sm font-medium text-on-surface">Policy Note</p>
+<p class="text-xs text-on-surface-variant mt-1">Exchange policy: No return, only exchange within 7 days.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Related Products (Asymmetric Grid) -->
+<div class="mt-24 pt-16 border-t border-surface-container-high/50">
+<h2 class="font-headline text-3xl text-center mb-12 text-on-surface tracking-tight">You May Also Like</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+<!-- Product 1 -->
+<a class="group block" href="#">
+<div class="relative aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-4">
+<img alt="Related Product 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Indigo blue block printed cotton ethnic dress worn by a model against a textured light wall" src="https://lh3.googleusercontent.com/aida/ADBb0uj1UozxY3S5onINAwpSQqnlwiEbEVQOSiJG9pMFVC-NdDWw2WGPuP0VURIkaaGlFXihYokzs7V0fz4hZ6m9oMxW2fYGGOdkSIfOH2LCrWqtaMczDtdtoWy0icjgf9IdJxr2QnV-cnwn5u_9Nb_b0i2H3J7fkcmz1rBAexyjX0K_G5OYNMfpxuY-_T41DnXRie3wbjoFveEwBlHcCbzMNFFApI6PX6p6tcYL7muIMtq3q5Pw9zdVw-czSZeQloIv8_z-ikyQZdKBFA">
+</div>
+<div class="text-center">
+<h3 class="font-medium text-on-surface">Indigo Block Print Set</h3>
+<p class="text-on-surface-variant mt-1">₹3,899</p>
+</div>
+</a>
+<!-- Product 2 (Pushed down slightly for asymmetry) -->
+<a class="group block md:mt-8" href="#">
+<div class="relative aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-4">
+<img alt="Related Product 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Sage green silk blend suit with minimal silver zari work, elegant and flowy" src="https://lh3.googleusercontent.com/aida/ADBb0ujGPy-tMhesWQAQdYMkxwFeANq_ptST_8V9BM4AMo_n3B3x4UCxHTqxe-9Nkzy7ajX2_kWU-L_ZdNt7HRjluu4bwt1hyt03__mFA3wXaXLeCrBhcApSYZ_xnjvMBVeRoeOYOuNMjfNMF6V8Nwv3ySLFpjON077Rgc6G-nFiP3DJcE8qp-CJGTZHpUvuzSiSz8GlyV_Li1YYXENgGGEAkXTSxyB1ASl6iVMRAq3DbOtOi3_zvCJTM57nv55NxY6xzRA7Hh0hfsi8-w">
+</div>
+<div class="text-center">
+<h3 class="font-medium text-on-surface">Sage Silk Blend Suit</h3>
+<p class="text-on-surface-variant mt-1">₹5,200</p>
+</div>
+</a>
+<!-- Product 3 -->
+<a class="group block" href="#">
+<div class="relative aspect-[3/4] rounded-lg overflow-hidden bg-surface-container-low mb-4">
+<img alt="Related Product 3" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Warm mustard yellow cotton kurta set with white chikankari embroidery details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARCnsJqKrjfzdx0agBnslYjmOY7gCuZeU65f8-tf6gUBTjxiSUE6-wOusR--ZA0iXStWZiSLFoEZob3WKJGLroSBxBv9TKNO7CyCMFtv6O-rzcplSkgMOelhtz4GMC4I_OZ_y6VYhTRvbLBB2yPRrZfuN89hkiLJ2zkyzmvBMCvSTreUOmnZ_--Pac8W7OyNrD7El5vEp671gsNdZjki_rYtfa2CgVygv9jbRVV7nGsWFLPO2O4UiYehQHS3__RyhlepACT222Yea2">
+</div>
+<div class="text-center">
+<h3 class="font-medium text-on-surface">Mustard Chikankari Set</h3>
+<p class="text-on-surface-variant mt-1">₹4,150</p>
+</div>
+</a>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-rose-100 dark:border-rose-900/30 bg-zinc-100 dark:bg-zinc-950 mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 w-full max-w-screen-2xl mx-auto">
+<div class="md:col-span-1">
+<span class="font-serif text-xl italic text-rose-900 dark:text-rose-100 mb-4 block">Radhe Fashion</span>
+<p class="text-zinc-500 dark:text-zinc-500 font-sans text-sm tracking-wide uppercase mt-4">© 2024 Radhe Fashion Boutique. Handcrafted Heritage.</p>
+</div>
+<div class="flex flex-col gap-3">
+<a class="font-sans text-sm tracking-wide uppercase text-zinc-500 dark:text-zinc-500 hover:text-rose-700 dark:hover:text-rose-400 underline underline-offset-4 decoration-rose-200 opacity-100 hover:opacity-80 transition-opacity" href="#">Privacy Policy</a>
+</div>
+<div class="flex flex-col gap-3">
+<a class="font-sans text-sm tracking-wide uppercase text-zinc-500 dark:text-zinc-500 hover:text-rose-700 dark:hover:text-rose-400 underline underline-offset-4 decoration-rose-200 opacity-100 hover:opacity-80 transition-opacity" href="#">Shipping &amp; Returns</a>
+</div>
+<div class="flex flex-col gap-3">
+<a class="font-sans text-sm tracking-wide uppercase text-zinc-500 dark:text-zinc-500 hover:text-rose-700 dark:hover:text-rose-400 underline underline-offset-4 decoration-rose-200 opacity-100 hover:opacity-80 transition-opacity" href="#">Wholesale</a>
+<a class="font-sans text-sm tracking-wide uppercase text-zinc-500 dark:text-zinc-500 hover:text-rose-700 dark:hover:text-rose-400 underline underline-offset-4 decoration-rose-200 opacity-100 hover:opacity-80 transition-opacity" href="#">Store Locator</a>
+</div>
+</div>
+</footer>
+</body></html>
